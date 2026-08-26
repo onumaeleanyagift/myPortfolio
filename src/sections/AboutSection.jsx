@@ -40,7 +40,7 @@ const AboutSection = () => {
             <h2 className="text-2xl text-center text-[#2DD4BF] font-semibold pb-8 lg:text-left md:text-left">
               My Skills & Technologies
             </h2>
-            <div className=" grid grid-rows-2 gap-4 lg:grid-rows-1 md:grid-rows-1">
+            <div className=" grid gap-4">
               <div className="flex flex-col items-justify bg-[#1D1D1D] rounded-lg p-6">
                 <div className="font-semibold pb-4">Frontend</div>
                 <div className="grid grid-cols-2 gap-2 text-center items-center lg:grid-cols-7 md:grid-cols-5 text-[#2DD4BF]">
