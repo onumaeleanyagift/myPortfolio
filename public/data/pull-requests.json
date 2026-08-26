@@ -1,5 +1,45 @@
 [
   {
+    "id": 5175558763,
+    "title": "feat: add loading, error, and empty states to events and sermons",
+    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/55",
+    "repository": "dominioncityalapere/dcalapere_webapp",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-08-17T21:25:53Z",
+    "updated_at": "2026-08-17T21:26:09Z"
+  },
+  {
+    "id": 5081348407,
+    "title": "Improve mobile responsiveness and enhance devotional parsing",
+    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/54",
+    "repository": "dominioncityalapere/dcalapere_webapp",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-08-06T12:55:12Z",
+    "updated_at": "2026-08-06T12:55:20Z"
+  },
+  {
+    "id": 5081328345,
+    "title": "Enhance devotional parsing and standardize event resources",
+    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/53",
+    "repository": "dominioncityalapere/dcalapere_webapp",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-08-06T12:53:01Z",
+    "updated_at": "2026-08-06T12:53:39Z"
+  },
+  {
+    "id": 5081265792,
+    "title": "Standardize event images and update Telegram resources link",
+    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/52",
+    "repository": "dominioncityalapere/dcalapere_webapp",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-08-06T12:45:18Z",
+    "updated_at": "2026-08-06T12:45:34Z"
+  },
+  {
     "id": 4390721138,
     "title": "Feature",
     "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/1",
@@ -48,45 +88,5 @@
     "merged": true,
     "created_at": "2026-04-25T13:45:05Z",
     "updated_at": "2026-04-25T13:45:16Z"
-  },
-  {
-    "id": 4328244305,
-    "title": "Added express server to deliver html page",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/6",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-04-25T13:44:07Z",
-    "updated_at": "2026-04-25T13:44:24Z"
-  },
-  {
-    "id": 3878201958,
-    "title": "Add Random quote generator",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/5",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-01-31T02:58:11Z",
-    "updated_at": "2026-01-31T02:58:22Z"
-  },
-  {
-    "id": 3826459021,
-    "title": "Add new craps game section to web page",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/4",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-01-18T07:27:24Z",
-    "updated_at": "2026-01-18T07:36:29Z"
-  },
-  {
-    "id": 3787853319,
-    "title": "Merge pull request #2 from onumaeleanyagift/craps-game",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/3",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-01-07T08:41:11Z",
-    "updated_at": "2026-01-07T08:41:22Z"
   }
 ]
