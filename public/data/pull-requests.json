@@ -1,5 +1,55 @@
 [
   {
+    "id": 5366513436,
+    "title": "Implement initial layout, Learning Management section, and refactor code",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/5",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T17:25:00Z",
+    "updated_at": "2026-09-06T17:25:19Z"
+  },
+  {
+    "id": 5366458869,
+    "title": "fix: refactor code structure",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/4",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T17:13:53Z",
+    "updated_at": "2026-09-06T17:14:11Z"
+  },
+  {
+    "id": 5366313123,
+    "title": "fix: update assessment implementation",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/3",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T16:45:42Z",
+    "updated_at": "2026-09-06T16:49:25Z"
+  },
+  {
+    "id": 5366254952,
+    "title": "feat: implement Learning Management section",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/2",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T16:35:02Z",
+    "updated_at": "2026-09-06T16:35:14Z"
+  },
+  {
+    "id": 5365864425,
+    "title": "implement initial page layout and responsive navigation",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/1",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T15:20:02Z",
+    "updated_at": "2026-09-06T15:20:34Z"
+  },
+  {
     "id": 5175558763,
     "title": "feat: add loading, error, and empty states to events and sermons",
     "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/55",
@@ -38,55 +88,5 @@
     "merged": true,
     "created_at": "2026-08-06T12:45:18Z",
     "updated_at": "2026-08-06T12:45:34Z"
-  },
-  {
-    "id": 4390721138,
-    "title": "Feature",
-    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/1",
-    "repository": "dominioncityalapere/dcalapere_webapp",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-05-06T10:47:45Z",
-    "updated_at": "2026-05-06T10:48:03Z"
-  },
-  {
-    "id": 4374450848,
-    "title": "Fix src path of the JavaScript file and CV file",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/10",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-05-04T06:31:24Z",
-    "updated_at": "2026-05-04T06:31:41Z"
-  },
-  {
-    "id": 4372910845,
-    "title": "Merge Stock analysis dashboard",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/8",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-05-03T20:38:02Z",
-    "updated_at": "2026-05-04T06:21:09Z"
-  },
-  {
-    "id": 4372954742,
-    "title": "Merge Main",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/9",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-05-03T20:54:27Z",
-    "updated_at": "2026-05-04T06:12:39Z"
-  },
-  {
-    "id": 4328246748,
-    "title": "Craps game",
-    "url": "https://github.com/onumaeleanyagift/personal-website-simvo/pull/7",
-    "repository": "onumaeleanyagift/personal-website-simvo",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-04-25T13:45:05Z",
-    "updated_at": "2026-04-25T13:45:16Z"
   }
 ]
