@@ -1,4 +1,5 @@
 import { supabase } from "../lib/supabase";
+import { fallbackExperience } from "../data/fallbackData";
 
 export async function getExperience() {
   const { data, error } = await supabase
@@ -7,8 +8,9 @@ export async function getExperience() {
     .order("sort_order", { ascending: true });
 
   if (error) {
-    throw error;
+    console.error("Supabase experience error:", error);
+    return fallbackExperience;
   }
 
-  return data || [];
+  return data?.length ? data : fallbackExperience;
 }

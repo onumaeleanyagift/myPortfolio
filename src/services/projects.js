@@ -1,4 +1,5 @@
 import { supabase } from "../lib/supabase";
+import { fallbackProjects } from "../data/fallbackData";
 
 export async function getProjects() {
   const { data, error } = await supabase
@@ -7,8 +8,9 @@ export async function getProjects() {
     .order("sort_order", { ascending: true });
 
   if (error) {
-    throw error;
+    console.error("Supabase projects error:", error);
+    return fallbackProjects;
   }
 
-  return data || [];
+  return data?.length ? data : fallbackProjects;
 }
