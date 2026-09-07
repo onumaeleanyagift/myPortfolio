@@ -11,10 +11,21 @@ jobs:
 
     steps:
       - name: Ping portfolio
-        run: curl -f https://onumaeleanya.vercel.app/ || exit 1
+        run: |
+          curl -f https://onumaeleanya.vercel.app/ || exit 1
+
+      - name: Check Supabase secret
+        run: |
+          if [ -z "${{ secrets.SUPABASE_ANON_KEY }}" ]; then
+            echo "SUPABASE_ANON_KEY is missing or empty"
+            exit 1
+          fi
+
+          echo "Supabase anon key is available"
 
       - name: Ping Supabase
         run: |
           curl -f "https://yjqvurvnsiomqmycbjyh.supabase.co/rest/v1/projects?select=id&limit=1" \
             -H "apikey: ${{ secrets.SUPABASE_ANON_KEY }}" \
+            -H "Authorization: Bearer ${{ secrets.SUPABASE_ANON_KEY }}" \
             || exit 1
