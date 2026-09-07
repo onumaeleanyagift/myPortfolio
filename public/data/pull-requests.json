@@ -1,5 +1,25 @@
 [
   {
+    "id": 5367850983,
+    "title": "feat: merge assessment updates into fix branch",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/7",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T21:46:23Z",
+    "updated_at": "2026-09-06T23:28:50Z"
+  },
+  {
+    "id": 5367765838,
+    "title": "feat: implement Tobams assessment page",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/6",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-06T21:28:55Z",
+    "updated_at": "2026-09-06T21:29:21Z"
+  },
+  {
     "id": 5366513436,
     "title": "Implement initial layout, Learning Management section, and refactor code",
     "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/5",
@@ -68,25 +88,5 @@
     "merged": true,
     "created_at": "2026-08-06T12:55:12Z",
     "updated_at": "2026-08-06T12:55:20Z"
-  },
-  {
-    "id": 5081328345,
-    "title": "Enhance devotional parsing and standardize event resources",
-    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/53",
-    "repository": "dominioncityalapere/dcalapere_webapp",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-08-06T12:53:01Z",
-    "updated_at": "2026-08-06T12:53:39Z"
-  },
-  {
-    "id": 5081265792,
-    "title": "Standardize event images and update Telegram resources link",
-    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/52",
-    "repository": "dominioncityalapere/dcalapere_webapp",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-08-06T12:45:18Z",
-    "updated_at": "2026-08-06T12:45:34Z"
   }
 ]
