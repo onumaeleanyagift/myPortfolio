@@ -1,5 +1,35 @@
 [
   {
+    "id": 5374524685,
+    "title": "fix: refine responsive layout and page presentation",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/10",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-07T12:14:54Z",
+    "updated_at": "2026-09-07T12:15:04Z"
+  },
+  {
+    "id": 5374025411,
+    "title": "feat: sync assessment updates into fix branch",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/9",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-07T11:28:08Z",
+    "updated_at": "2026-09-07T11:28:18Z"
+  },
+  {
+    "id": 5373974626,
+    "title": "feat: implement Tobams frontend assessment",
+    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/8",
+    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-09-07T11:23:13Z",
+    "updated_at": "2026-09-07T11:23:56Z"
+  },
+  {
     "id": 5367850983,
     "title": "feat: merge assessment updates into fix branch",
     "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/7",
@@ -58,35 +88,5 @@
     "merged": true,
     "created_at": "2026-09-06T16:35:02Z",
     "updated_at": "2026-09-06T16:35:14Z"
-  },
-  {
-    "id": 5365864425,
-    "title": "implement initial page layout and responsive navigation",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/1",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-06T15:20:02Z",
-    "updated_at": "2026-09-06T15:20:34Z"
-  },
-  {
-    "id": 5175558763,
-    "title": "feat: add loading, error, and empty states to events and sermons",
-    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/55",
-    "repository": "dominioncityalapere/dcalapere_webapp",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-08-17T21:25:53Z",
-    "updated_at": "2026-08-17T21:26:09Z"
-  },
-  {
-    "id": 5081348407,
-    "title": "Improve mobile responsiveness and enhance devotional parsing",
-    "url": "https://github.com/dominioncityalapere/dcalapere_webapp/pull/54",
-    "repository": "dominioncityalapere/dcalapere_webapp",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-08-06T12:55:12Z",
-    "updated_at": "2026-08-06T12:55:20Z"
   }
 ]
