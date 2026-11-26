@@ -1,5 +1,55 @@
 [
   {
+    "id": 6615196934,
+    "title": "docs: add assessment documentation and screenshots",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/6",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-25T22:38:38Z",
+    "updated_at": "2026-11-25T22:39:19Z"
+  },
+  {
+    "id": 6610510815,
+    "title": "feat: simplify CORS origins and set API base URL directly",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/4",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-25T17:57:23Z",
+    "updated_at": "2026-11-25T21:28:37Z"
+  },
+  {
+    "id": 6609815364,
+    "title": "feat: connect dashboard metrics to report data",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/3",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-25T17:17:19Z",
+    "updated_at": "2026-11-25T21:28:34Z"
+  },
+  {
+    "id": 6614102203,
+    "title": "chore: remove local database file",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/5",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-25T21:27:51Z",
+    "updated_at": "2026-11-25T21:28:07Z"
+  },
+  {
+    "id": 6609640372,
+    "title": "Feat/report submission",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/2",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-25T17:07:26Z",
+    "updated_at": "2026-11-25T17:07:40Z"
+  },
+  {
     "id": 6602144320,
     "title": "Feat/church admin dashboard",
     "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/1",
@@ -38,55 +88,5 @@
     "merged": true,
     "created_at": "2026-09-07T11:28:08Z",
     "updated_at": "2026-09-07T11:28:18Z"
-  },
-  {
-    "id": 5373974626,
-    "title": "feat: implement Tobams frontend assessment",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/8",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-07T11:23:13Z",
-    "updated_at": "2026-09-07T11:23:56Z"
-  },
-  {
-    "id": 5367850983,
-    "title": "feat: merge assessment updates into fix branch",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/7",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-06T21:46:23Z",
-    "updated_at": "2026-09-06T23:28:50Z"
-  },
-  {
-    "id": 5367765838,
-    "title": "feat: implement Tobams assessment page",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/6",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-06T21:28:55Z",
-    "updated_at": "2026-09-06T21:29:21Z"
-  },
-  {
-    "id": 5366513436,
-    "title": "Implement initial layout, Learning Management section, and refactor code",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/5",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-06T17:25:00Z",
-    "updated_at": "2026-09-06T17:25:19Z"
-  },
-  {
-    "id": 5366458869,
-    "title": "fix: refactor code structure",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/4",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-06T17:13:53Z",
-    "updated_at": "2026-09-06T17:14:11Z"
   }
 ]
