@@ -1,5 +1,25 @@
 [
   {
+    "id": 6634221246,
+    "title": "feat: refresh application screenshots for dashboard and reports page",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/8",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-26T20:01:55Z",
+    "updated_at": "2026-11-26T20:02:19Z"
+  },
+  {
+    "id": 6634098835,
+    "title": "Feat/report pagination and final review",
+    "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/7",
+    "repository": "onumaeleanyagift/ardenwell-church-admin-portal",
+    "state": "closed",
+    "merged": true,
+    "created_at": "2026-11-26T19:53:32Z",
+    "updated_at": "2026-11-26T19:53:58Z"
+  },
+  {
     "id": 6615196934,
     "title": "docs: add assessment documentation and screenshots",
     "url": "https://github.com/onumaeleanyagift/ardenwell-church-admin-portal/pull/6",
@@ -68,25 +88,5 @@
     "merged": true,
     "created_at": "2026-09-07T20:57:42Z",
     "updated_at": "2026-09-07T20:57:51Z"
-  },
-  {
-    "id": 5374524685,
-    "title": "fix: refine responsive layout and page presentation",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/10",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-07T12:14:54Z",
-    "updated_at": "2026-09-07T12:15:04Z"
-  },
-  {
-    "id": 5374025411,
-    "title": "feat: sync assessment updates into fix branch",
-    "url": "https://github.com/onumaeleanyagift/tobams-frontend-intern-assessment/pull/9",
-    "repository": "onumaeleanyagift/tobams-frontend-intern-assessment",
-    "state": "closed",
-    "merged": true,
-    "created_at": "2026-09-07T11:28:08Z",
-    "updated_at": "2026-09-07T11:28:18Z"
   }
 ]
