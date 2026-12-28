@@ -598,6 +598,70 @@ html[data-theme="light"] .portfolio-main > section {
   border-color: transparent !important;
 }
 
+/* Shared button surface and state colors. Keep the pressed state on-brand in both themes. */
+.action-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  border-radius: .75rem;
+  font-weight: 650;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease, filter .18s ease, transform .18s ease;
+}
+.button-primary {
+  border: 1px solid #91a8ff !important;
+  background-color: #91a8ff !important;
+  background-image: none !important;
+  color: #111720 !important;
+}
+.button-primary:hover { background-color: #a6b7ff !important; filter: brightness(1.04); }
+.button-primary:active { background-color: #788fe9 !important; filter: none; transform: translateY(1px); }
+.button-secondary {
+  border: 1px solid rgba(220, 228, 239, .45) !important;
+  background: transparent !important;
+  color: #f1f4f8 !important;
+}
+.button-secondary:hover { border-color: #91a8ff !important; background-color: rgba(145, 168, 255, .1) !important; color: #c4d0ff !important; }
+.button-secondary:active { background-color: rgba(145, 168, 255, .2) !important; color: #dbe2ff !important; transform: translateY(1px); }
+.action-button:focus-visible { outline: 2px solid #91a8ff; outline-offset: 3px; }
+html[data-theme="light"] .button-primary { background-color: #d7e0ff !important; color: #17202d !important; }
+html[data-theme="light"] .button-primary:hover { background-color: #c5d2ff !important; }
+html[data-theme="light"] .button-primary:active { background-color: #b2c2ff !important; }
+html[data-theme="light"] .button-secondary { border-color: #c8d0d9 !important; color: #1d2733 !important; }
+html[data-theme="light"] .button-secondary:hover { border-color: #788fe9 !important; background-color: #eef1ff !important; color: #354b9e !important; }
+html[data-theme="light"] .button-secondary:active { background-color: #e0e7ff !important; color: #293d8b !important; }
+
+.hero-role-badge { max-width: 100%; white-space: nowrap; }
+.hero-actions { width: fit-content; max-width: 100%; }
+.hero-action { padding: .75rem 1.1rem; }
+
+/* Admin owns the project copy; clamp long descriptions so they do not stretch the cards. */
+.featured-project-description,
+.home-project-description,
+.project-card-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.featured-project-description { -webkit-line-clamp: 3; }
+.home-project-description { -webkit-line-clamp: 4; }
+.project-card-description { -webkit-line-clamp: 3; }
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  .about-hero-visual { padding-bottom: 4rem; }
+}
+
+@media (max-width: 640px) {
+  .hero-role-badge { gap: .35rem; padding: .35rem .55rem; font-size: clamp(10px, 3vw, 12px); letter-spacing: -.015em; }
+  .hero-role-badge svg { height: .85rem; width: .85rem; }
+  .hero-actions { width: 100%; gap: .5rem; }
+  .hero-action { min-width: 0; flex: 1 1 0; gap: .3rem; padding: .7rem .45rem; font-size: clamp(10px, 3.15vw, 13px); }
+}
+
 html[data-theme="light"] .home-interest-card,
 html[data-theme="light"] .home-project-card,
 html[data-theme="light"] .quick-links-panel,

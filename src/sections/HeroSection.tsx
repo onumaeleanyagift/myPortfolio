@@ -1,23 +1,24 @@
 import { ArrowDownToLine, ArrowUpRight, Code2, Crosshair, GraduationCap, Layers3 } from "lucide-react";
 import portrait from "../assets/images/Onuma-Hoodie-Cutout.png";
+import ActionButton from "../components/ActionButton";
 import PageContainer from "../components/PageContainer";
 import StatItem from "../components/StatItem";
 
-const stats = [
-  { icon: Code2, value: "3+", label: "Years of experience" },
-  { icon: Layers3, value: "6+", label: "Projects built" },
-  { icon: GraduationCap, value: "1", label: "Master’s (ongoing)" },
-  { icon: Crosshair, value: "Focus", label: "Software Engineering, Cloud, Distributed Systems" },
-];
+export default function HeroSection({ projectsBuilt, yearsExperience }: { projectsBuilt: number; yearsExperience: number }) {
+  const stats = [
+    { icon: Code2, value: `${yearsExperience}+`, label: "Years of experience" },
+    { icon: Layers3, value: `${projectsBuilt}`, label: "Projects built" },
+    { icon: GraduationCap, value: "1", label: "Master’s (ongoing)" },
+    { icon: Crosshair, value: "Focus", label: "Software Engineering, Cloud, Distributed Systems" },
+  ];
 
-export default function HeroSection() {
   return (
     <section id="home" className="home-hero relative isolate overflow-hidden border-b border-white/10 bg-[#020c12] pt-16">
       <div aria-hidden="true" className="hero-ambient absolute inset-0 -z-10" />
       <PageContainer>
         <div className="grid min-h-[420px] grid-cols-1 items-center gap-1 md:grid-cols-[1.1fr_0.9fr] lg:grid-cols-[0.96fr_1.04fr]">
           <div className="relative z-20 max-w-[560px] py-7 lg:py-9">
-            <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-300/45 px-3 py-1.5 text-xs font-medium text-white sm:text-sm">
+            <p className="hero-role-badge mb-4 inline-flex items-center gap-2 rounded-full border border-cyan-300/45 px-3 py-1.5 text-xs font-medium text-white sm:text-sm">
               <Code2 aria-hidden="true" className="h-4 w-4" />
               Software Engineer <span className="text-cyan-300">•</span> Builder <span className="text-cyan-300">•</span> Researcher
             </p>
@@ -31,9 +32,9 @@ export default function HeroSection() {
             <p className="mt-3 max-w-[520px] text-sm leading-[1.55] text-slate-200 sm:text-base">
               I’m deepening my focus in software engineering, cloud computing, distributed systems, and cybersecurity through my Master’s studies.
             </p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a className="button-primary inline-flex items-center gap-2 px-5 py-3 text-sm" href="/projects">Explore My Work <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>
-              <a className="inline-flex items-center gap-2 rounded-xl border border-white/35 px-5 py-3 text-sm font-semibold text-white transition hover:border-cyan-300 hover:text-cyan-200" href="/contact"><ArrowDownToLine aria-hidden="true" className="h-4 w-4" /> Download CV</a>
+            <div className="hero-actions mt-5 flex flex-nowrap gap-2">
+              <ActionButton href="/projects" className="hero-action"><span>Explore My Work</span><ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" /></ActionButton>
+              <ActionButton href="/contact" variant="secondary" className="hero-action"><ArrowDownToLine aria-hidden="true" className="h-4 w-4 shrink-0" /><span>Download CV</span></ActionButton>
             </div>
           </div>
 

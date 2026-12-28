@@ -24,7 +24,7 @@ export default function ProjectCard({ project }: { project: PortfolioProject }) 
       </div>
       <div className="flex flex-1 flex-col p-5 sm:p-6">
         <h2 className="text-xl font-bold text-white">{project.title}</h2>
-        <p className="mt-2 min-h-[84px] flex-1 text-sm leading-6 text-slate-400">{project.description}</p>
+        <p className="project-card-description mt-2 min-h-[72px] flex-1 text-sm leading-6 text-slate-400">{project.description}</p>
         <div className="mt-4 flex flex-wrap gap-2">{project.technologies.map((technology) => <TechnologyTag key={technology} name={technology} />)}</div>
         {(project.live || project.github) && <div className="mt-5 flex flex-wrap gap-4 border-t border-white/10 pt-4">
           {project.live && <a className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-cyan-100" href={project.live} target="_blank" rel="noreferrer">View project <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>}

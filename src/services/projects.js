@@ -12,5 +12,5 @@ export async function getProjects() {
     return fallbackProjects;
   }
 
-  return data?.length ? data : fallbackProjects;
+  return data ?? fallbackProjects;
 }

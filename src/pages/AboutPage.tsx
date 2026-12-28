@@ -1,10 +1,12 @@
 import { ArrowDownToLine, ArrowUpRight, BookOpen, BrainCircuit, Check, Cloud, Code2, Layers3, Network, PenLine, Plane, Rocket, Settings2, ShieldCheck, UserRound } from "lucide-react";
 import portrait from "../assets/images/Onuma-Hoodie-Cutout.png";
 import CalloutBanner from "../components/CalloutBanner";
+import ActionButton from "../components/ActionButton";
 import InterestCard from "../components/InterestCard";
 import PageContainer from "../components/PageContainer";
 import SectionHeading from "../components/SectionHeading";
 import StatItem from "../components/StatItem";
+import usePortfolioData from "../hooks/usePortfolioData";
 
 const interests = [
   { icon: Code2, title: "Software engineering" },
@@ -24,26 +26,27 @@ const facts = [
 ];
 
 export default function AboutPage() {
+  const { projects } = usePortfolioData();
   return (
     <>
       <section className="about-hero relative overflow-hidden border-b border-white/10 pt-24 sm:pt-28">
         <PageContainer>
-          <div className="grid items-start gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="grid items-start gap-8 sm:grid-cols-[1.1fr_0.9fr] sm:gap-6 lg:gap-8">
             <div className="relative z-10 pb-8 lg:py-10">
               <p className="mb-4 flex items-center gap-2 text-sm font-bold uppercase tracking-[0.16em] text-cyan-400"><UserRound aria-hidden="true" className="h-5 w-5" /> About me</p>
               <h1 className="max-w-xl text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">Building useful software, exploring <span className="text-cyan-400">bigger questions.</span></h1>
               <p className="mt-5 max-w-xl text-base leading-7 text-slate-300">I’m Eleanya Onuma, a software engineer and research-focused builder. I design and build web applications, automate workflows, and work with data-driven systems. I’m also deepening my understanding of software engineering, cloud computing, distributed systems, and cybersecurity through my Master’s and future PhD journey.</p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <a className="button-primary inline-flex items-center gap-2 px-5 py-3 text-sm" href="/contact"><ArrowDownToLine aria-hidden="true" className="h-4 w-4" /> Request CV <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>
-                <a className="inline-flex items-center gap-2 rounded-[0.65rem] border border-white/20 px-5 py-3 text-sm font-semibold text-white hover:border-cyan-300 hover:text-cyan-200" href="/contact">Get in touch</a>
+                <ActionButton href="/contact" className="px-5 py-3 text-sm"><ArrowDownToLine aria-hidden="true" className="h-4 w-4" /> Request CV <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></ActionButton>
+                <ActionButton href="/contact" variant="secondary" className="px-5 py-3 text-sm">Get in touch</ActionButton>
               </div>
             </div>
-            <div className="relative mx-auto w-full max-w-[580px] self-start">
+            <div className="about-hero-visual relative mx-auto w-full max-w-[580px] self-start">
               <div aria-hidden="true" className="about-portrait-backdrop absolute inset-x-6 bottom-0 top-10 rounded-t-[45%] rounded-b-2xl border border-cyan-300/30 bg-gradient-to-br from-cyan-500/20 to-blue-800/10 shadow-[0_0_80px_rgba(34,211,238,.16)]" />
               <img src={portrait} alt="Eleanya Onuma wearing a black hoodie" className="about-portrait relative z-10 mx-auto max-h-[530px] w-full self-start object-contain object-bottom" />
-              <div className="about-hero-stats relative z-20 mt-4 w-full rounded-2xl border border-white/20 bg-[#0a1b25]/95 p-4 shadow-2xl backdrop-blur md:mx-auto md:max-w-[370px] md:mt-5 lg:absolute lg:bottom-8 lg:right-0 lg:top-auto lg:mt-0 lg:w-52 lg:max-w-none">
+              <div className="about-hero-stats relative z-20 mt-4 w-full rounded-2xl border border-white/20 bg-[#0a1b25]/95 p-4 shadow-2xl backdrop-blur sm:absolute sm:bottom-8 sm:right-0 sm:top-auto sm:mt-0 sm:w-52 sm:max-w-none">
                 <StatItem icon={Code2} value="3+" label="Years of experience" variant="compact" className="border-b border-white/10 py-3 first:pt-0" />
-                <StatItem icon={Layers3} value="6+" label="Projects built" variant="compact" className="border-b border-white/10 py-3" />
+                <StatItem icon={Layers3} value={`${projects.length}`} label="Projects built" variant="compact" className="border-b border-white/10 py-3" />
                 <StatItem icon={BookOpen} value="1" label="Master’s (ongoing)" variant="compact" className="pt-3" />
               </div>
             </div>

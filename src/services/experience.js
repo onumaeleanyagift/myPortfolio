@@ -12,5 +12,5 @@ export async function getExperience() {
     return fallbackExperience;
   }
 
-  return data?.length ? data : fallbackExperience;
+  return data ?? fallbackExperience;
 }

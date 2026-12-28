@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { ArrowUpRight } from "lucide-react";
+import ActionButton from "./ActionButton";
 
 type CalloutBannerProps = {
   icon: ReactNode;
@@ -18,9 +19,9 @@ export default function CalloutBanner({ icon, title, description, href, action }
           <h2 className="text-xl font-bold text-white sm:text-2xl">{title}</h2>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-300 sm:text-base">{description}</p>
         </div>
-        <a className="button-primary inline-flex shrink-0 items-center justify-center gap-2 px-5 py-3 text-sm" href={href}>
+        <ActionButton href={href} className="shrink-0 px-5 py-3 text-sm">
           {action}<ArrowUpRight aria-hidden="true" className="h-4 w-4" />
-        </a>
+        </ActionButton>
       </div>
     </section>
   );

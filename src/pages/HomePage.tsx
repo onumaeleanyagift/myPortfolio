@@ -1,10 +1,12 @@
-import { ArrowUpRight, BrainCircuit, ChartNoAxesColumnIncreasing, Cloud, Code2, FolderKanban, Layers3, Network, Search, Send, ShieldCheck, Settings2 } from "lucide-react";
+import { ArrowUpRight, BrainCircuit, Cloud, Layers3, Network, Send, ShieldCheck, Settings2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import TechnologyTag from "../components/TechnologyTag";
+import ActionButton from "../components/ActionButton";
 import PageContainer from "../components/PageContainer";
-import HomeHighlights from "../sections/HomeHighlights";
+import HomeProjectHighlights from "../sections/HomeProjectHighlights";
 import HeroSection from "../sections/HeroSection";
 import TechStackTicker from "../sections/TechStackTicker";
+import usePortfolioData, { getProjectIcon } from "../hooks/usePortfolioData";
 
 const interests: { icon: LucideIcon; title: string }[] = [
   { icon: Cloud, title: "Cloud Computing" },
@@ -15,19 +17,15 @@ const interests: { icon: LucideIcon; title: string }[] = [
   { icon: Settings2, title: "Infrastructure Automation" },
 ];
 
-const projects: { icon: LucideIcon; title: string; description: string; tags: string[] }[] = [
-  { icon: Layers3, title: "Health Content Companion", description: "AI-powered health education and content platform.", tags: ["React", "FastAPI"] },
-  { icon: ChartNoAxesColumnIncreasing, title: "Stock Analysis Dashboard", description: "Financial data analysis and visualisation dashboard.", tags: ["React", "Python"] },
-  { icon: FolderKanban, title: "North Light Project Management", description: "A project management system for planning and collaboration.", tags: ["React", "Node.js"] },
-  { icon: Search, title: "Job Finder", description: "Job search app that aggregates listings through Adzuna API.", tags: ["React", "TypeScript"] },
-];
-
 export default function HomePage() {
+  const { projects, yearsExperience } = usePortfolioData();
+  const projectCards = projects.slice(0, 4);
+
   return (
     <>
-      <HeroSection />
+      <HeroSection projectsBuilt={projects.length} yearsExperience={yearsExperience} />
       <TechStackTicker />
-      <HomeHighlights />
+      <HomeProjectHighlights projects={projects} />
 
       <section className="home-interests-section bg-[#020c12] py-7 sm:py-8">
         <PageContainer>
@@ -48,12 +46,13 @@ export default function HomePage() {
             <a className="inline-flex items-center gap-2 text-xs font-medium text-slate-200 hover:text-cyan-300 sm:text-sm" href="/projects">View All Projects <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {projects.map(({ icon: Icon, title, description, tags }) => <article key={title} className="home-project-card rounded-2xl border border-cyan-200/20 p-4">
+            {projectCards.map((project) => { const Icon = getProjectIcon(project); return <article key={project.id} className="home-project-card rounded-2xl border border-cyan-200/20 p-4">
               <Icon aria-hidden="true" className="h-8 w-8 text-cyan-300" strokeWidth={1.8} />
-              <h3 className="mt-2 min-h-10 text-base font-semibold leading-5 text-white">{title}</h3>
-              <p className="mt-1 min-h-10 text-xs leading-4 text-slate-300">{description}</p>
-              <div className="mt-3 flex flex-wrap gap-1.5">{tags.map((tag) => <TechnologyTag key={tag} name={tag} className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-xs text-slate-200" iconClassName="h-3 w-3" />)}</div>
-            </article>)}
+              <h3 className="mt-2 min-h-10 text-base font-semibold leading-5 text-white">{project.title}</h3>
+              <p className="home-project-description mt-1 min-h-10 text-xs leading-4 text-slate-300">{project.description}</p>
+              <div className="mt-3 flex flex-wrap gap-1.5">{(project.technologies ?? []).slice(0, 2).map((tag) => <TechnologyTag key={tag} name={tag} className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-xs text-slate-200" iconClassName="h-3 w-3" />)}</div>
+            </article>; })}
+            {projects.length === 0 && <p className="text-slate-300 sm:col-span-2 lg:col-span-4">Add projects in the admin page to show them here.</p>}
           </div>
         </PageContainer>
       </section>
@@ -63,7 +62,7 @@ export default function HomePage() {
           <div className="home-cta flex flex-col gap-4 rounded-2xl border border-cyan-300/45 bg-gradient-to-r from-[#172531] via-[#0c1c27] to-[#06212b] p-5 sm:flex-row sm:items-center sm:gap-5 sm:p-6">
             <div className="flex shrink-0 items-center justify-center border-b border-cyan-300/45 pb-3 text-slate-300 sm:border-b-0 sm:border-r sm:pb-0 sm:pr-5"><Send aria-hidden="true" className="h-10 w-10 -rotate-12" strokeWidth={1.5} /></div>
             <div className="flex-1"><h2 className="text-2xl font-bold text-white">Let’s build something together.</h2><p className="mt-2 text-sm leading-5 text-slate-200">I’m open to job opportunities, research collaborations, and impactful projects.</p></div>
-            <a className="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl border border-white/50 bg-gradient-to-br from-white to-slate-300 px-5 py-3 text-sm font-bold text-slate-900 shadow-lg transition hover:brightness-110" href="/contact">Get in Touch <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></a>
+            <ActionButton href="/contact" className="shrink-0 px-5 py-3 text-sm">Get in Touch <ArrowUpRight aria-hidden="true" className="h-4 w-4" /></ActionButton>
           </div>
         </PageContainer>
       </section>
