@@ -7,7 +7,7 @@ type PageContainerProps = {
   id?: string;
 };
 
-const baseClasses = "mx-auto w-full max-w-[1280px] px-5 sm:px-6 lg:px-7";
+const baseClasses = "mx-auto w-full max-w-[1120px] px-5 sm:px-7 lg:px-8";
 
 export default function PageContainer({
   children,

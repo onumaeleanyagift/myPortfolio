@@ -52,7 +52,7 @@ export default function HomePage() {
               <Icon aria-hidden="true" className="h-8 w-8 text-cyan-300" strokeWidth={1.8} />
               <h3 className="mt-2 min-h-10 text-base font-semibold leading-5 text-white">{title}</h3>
               <p className="mt-1 min-h-10 text-xs leading-4 text-slate-300">{description}</p>
-              <div className="mt-3 flex flex-wrap gap-1.5">{tags.map((tag) => <TechnologyTag key={tag} name={tag} className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-[10px] text-slate-200" iconClassName="h-3 w-3" />)}</div>
+              <div className="mt-3 flex flex-wrap gap-1.5">{tags.map((tag) => <TechnologyTag key={tag} name={tag} className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-xs text-slate-200" iconClassName="h-3 w-3" />)}</div>
             </article>)}
           </div>
         </PageContainer>

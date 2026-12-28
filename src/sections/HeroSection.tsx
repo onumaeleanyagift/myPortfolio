@@ -43,7 +43,7 @@ export default function HeroSection() {
 
             <div className="hero-code-panel absolute right-0 top-[5%] z-[5] w-[168px] rounded-xl border border-slate-400/70 bg-[#07131c]/95 p-2.5 shadow-[0_12px_40px_rgba(0,0,0,.4)] sm:w-[185px] md:top-[8%] lg:top-[12%] lg:w-[205px] lg:p-3">
               <div className="mb-3 flex gap-1.5"><i className="h-2 w-2 rounded-full bg-rose-300" /><i className="h-2 w-2 rounded-full bg-amber-200" /><i className="h-2 w-2 rounded-full bg-cyan-300" /></div>
-              <pre className="whitespace-pre-wrap font-mono text-[10px] leading-[1.45] text-slate-100"><span>const builder = &#123;</span>{"\n"}  focus: [<span className="text-lime-300">{'"web applications"'}</span>,{"\n"}    <span className="text-lime-300">{'"automation"'}</span>,{"\n"}    <span className="text-lime-300">{'"data systems"'}</span>,{"\n"}    <span className="text-lime-300">{'"cloud & security"'}</span>],{"\n"}&#125;;</pre>
+              <pre className="whitespace-pre-wrap font-mono text-xs leading-[1.45] text-slate-100"><span>const builder = &#123;</span>{"\n"}  focus: [<span className="text-lime-300">{'"web applications"'}</span>,{"\n"}    <span className="text-lime-300">{'"automation"'}</span>,{"\n"}    <span className="text-lime-300">{'"data systems"'}</span>,{"\n"}    <span className="text-lime-300">{'"cloud & security"'}</span>],{"\n"}&#125;;</pre>
             </div>
           </div>
         </div>

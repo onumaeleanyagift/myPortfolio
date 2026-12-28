@@ -33,7 +33,7 @@ export default function ContactPage() {
   return (
     <>
       <PageIntro eyebrow="Contact" icon={Mail} visualIcons={[Mail, Handshake, Code2, Mic2]} title={<>Let’s connect and build something <span className="text-cyan-400">meaningful.</span></>} description="I’m open to job opportunities, research collaborations, project ideas, speaking, and other meaningful conversations in software engineering and technology." />
-      <section className="border-b border-white/10 py-5 sm:py-7"><PageContainer className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">{contactTypes.map(({ icon: Icon, title, text }) => <article key={title} className="border-b border-white/10 pb-3 last:border-0 sm:border-r sm:px-4 sm:pb-0 sm:last:border-0"><Icon className="h-7 w-7 text-cyan-400" /><h2 className="mt-2 font-bold text-white">{title}</h2><p className="mt-1 text-xs leading-5 text-slate-400">{text}</p></article>)}</PageContainer></section>
+      <section className="border-b border-white/10 py-5 sm:py-7"><PageContainer className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">{contactTypes.map(({ icon: Icon, title, text }) => <article key={title} className="pb-2 sm:border-r sm:border-white/10 sm:px-4 sm:pb-0 sm:last:border-r-0"><Icon className="h-7 w-7 text-cyan-400" /><h2 className="mt-2 font-bold text-white">{title}</h2><p className="mt-1 text-xs leading-5 text-slate-400">{text}</p></article>)}</PageContainer></section>
       <section className="py-9 sm:py-12">
         <PageContainer className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
           <div>
@@ -48,7 +48,7 @@ export default function ContactPage() {
               {error && <p role="alert" className="text-sm text-rose-300">{error}</p>}
             </form>
           </div>
-          <aside className="border-l border-white/10 pl-0 lg:pl-8">
+          <aside className="border-l-0 pl-0 lg:border-l lg:border-white/10 lg:pl-8">
             <h2 className="text-3xl font-bold text-white">Get in touch</h2><span className="mt-3 block h-1 w-12 rounded bg-cyan-400" />
             <div className="mt-6 space-y-5">
               <a className="contact-detail" href="mailto:onumaeleanyagift@gmail.com"><span className="contact-icon"><Mail /></span><span><strong>Email</strong><small>onumaeleanyagift@gmail.com</small></span></a>

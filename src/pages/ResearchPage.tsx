@@ -1,4 +1,4 @@
-import { ArrowUpRight, BookOpen, BrainCircuit, Cloud, Code2, FileText, Handshake, Layers3, Network, ShieldCheck, Target, Workflow } from "lucide-react";
+import { ArrowUpRight, BrainCircuit, Cloud, Code2, FileText, FlaskConical, GraduationCap, Handshake, Layers3, Network, ShieldCheck, Target, Workflow } from "lucide-react";
 import CalloutBanner from "../components/CalloutBanner";
 import InterestCard from "../components/InterestCard";
 import PageContainer from "../components/PageContainer";
@@ -23,7 +23,7 @@ const topics = [
 export default function ResearchPage() {
   return (
     <>
-      <PageIntro eyebrow="Research" icon={BrainCircuit} visualIcons={[Code2, Cloud, ShieldCheck, Layers3]} title={<>Exploring reliable, secure, and scalable <span className="text-cyan-400">software systems.</span></>} description="My research interests lie at the intersection of software engineering, cloud computing, distributed systems, and cybersecurity, with a focus on building secure, cloud-native, and trustworthy software systems." />
+      <PageIntro eyebrow="Research" icon={FlaskConical} visualIcons={[Code2, Cloud, ShieldCheck, Layers3]} title={<>Exploring reliable, secure, and scalable <span className="text-cyan-400">software systems.</span></>} description="My research interests lie at the intersection of software engineering, cloud computing, distributed systems, and cybersecurity, with a focus on building secure, cloud-native, and trustworthy software systems." />
       <section className="border-b border-white/10 py-8 sm:py-10">
         <PageContainer>
           <div className="grid gap-3 sm:grid-cols-[280px_1fr] sm:items-center"><SectionHeading>Research interests</SectionHeading><p className="border-l border-white/20 pl-5 text-sm text-slate-400 sm:text-base">Key areas I’m exploring through my studies, projects, and future research.</p></div>
@@ -33,7 +33,7 @@ export default function ResearchPage() {
       <section className="border-b border-white/10 py-8 sm:py-10">
         <PageContainer className="grid gap-8 md:grid-cols-2">
           <article className="border-b border-white/10 pb-7 md:border-b-0 md:border-r md:pb-0 md:pr-8"><h2 className="flex items-center gap-3 text-2xl font-bold text-white"><Target className="h-7 w-7 text-cyan-400" /> Research goal</h2><p className="mt-4 text-sm leading-7 text-slate-300 sm:text-base">To design and build software systems that are scalable, reliable, and secure, and to contribute practical knowledge that improves how we develop, deploy, and operate modern applications in cloud and distributed environments.</p></article>
-          <article><h2 className="flex items-center gap-3 text-2xl font-bold text-white"><BookOpen className="h-7 w-7 text-cyan-400" /> Current focus</h2><p className="mt-4 text-sm leading-7 text-slate-300 sm:text-base">I’m currently pursuing a Master of Information Technology (Software Engineering) at Miva Open University, and I’m planning to pursue a PhD in Software Engineering with a focus on cloud computing, distributed systems, and cybersecurity.</p></article>
+          <article><h2 className="flex items-center gap-3 text-2xl font-bold text-white"><GraduationCap className="h-7 w-7 text-cyan-400" /> Current focus</h2><p className="mt-4 text-sm leading-7 text-slate-300 sm:text-base">I’m currently pursuing a Master of Information Technology (Software Engineering) at Miva Open University, and I’m planning to pursue a PhD in Software Engineering with a focus on cloud computing, distributed systems, and cybersecurity.</p></article>
         </PageContainer>
       </section>
       <section className="py-10 sm:py-12">

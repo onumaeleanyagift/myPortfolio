@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  font-family: Inter, "Space Grotesk", sans-serif;
+  font-family: "Geist", sans-serif;
   color: #f8fafc;
   background: #06131a;
   font-synthesis: none;
@@ -16,7 +16,7 @@ h1,
 h2,
 h3,
 h4 {
-  font-family: "Space Grotesk", Inter, sans-serif;
+  font-family: inherit;
 }
 
 html {

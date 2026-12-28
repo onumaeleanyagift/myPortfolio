@@ -1,4 +1,4 @@
-import { Award, BriefcaseBusiness, CalendarDays, ChartNoAxesColumnIncreasing, Cloud, Code2, Landmark, Layers3 } from "lucide-react";
+import { Award, BriefcaseBusiness, CalendarDays, ChartNoAxesColumnIncreasing, Cloud, Code2, Database, Landmark, Layers3, Workflow } from "lucide-react";
 import BrandIcon from "../components/BrandIcon";
 import TechnologyTag from "../components/TechnologyTag";
 import PageContainer from "../components/PageContainer";
@@ -76,7 +76,7 @@ export default function ExperiencePage() {
               <article key={role.role} className="relative grid grid-cols-[44px_minmax(0,1fr)] gap-3 pb-8 pl-10 sm:grid-cols-[64px_minmax(0,1fr)_200px] sm:gap-5 sm:pl-14">
                 <span aria-hidden="true" className="absolute left-[8px] top-2 h-3.5 w-3.5 rounded-full border-2 border-cyan-300 bg-[#06131a] shadow-[0_0_12px_rgba(34,211,238,.6)]" />
                 <div aria-label={`${role.company} logo`} className="company-logo flex h-11 w-11 items-center justify-center self-start rounded-xl border border-cyan-200/35 bg-[#0a1b25] text-cyan-300 sm:h-14 sm:w-14">
-                  {role.logo === "Huawei" ? <BrandIcon name="Huawei" className="h-8 w-8" /> : role.logo === "GU" ? <Landmark aria-hidden="true" className="h-7 w-7" /> : <span className="text-lg font-black tracking-tight"><span className="text-cyan-300">T</span><span className="text-white">C</span></span>}
+                  {role.logo === "Huawei" ? <BrandIcon name="Huawei" className="h-8 w-8" /> : role.logo === "GU" ? <Landmark aria-hidden="true" className="h-7 w-7" /> : <Code2 aria-hidden="true" className="h-7 w-7" />}
                 </div>
                 <div className="border-b border-white/10 pb-7">
                   <div className="flex flex-wrap items-start justify-between gap-3">

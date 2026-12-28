@@ -30,13 +30,13 @@ export default function EducationPage() {
           { icon: Code2, title: "Software", detail: "Engineering focus" },
           { icon: Layers3, title: "Continuous", detail: "Learning" },
           { icon: BookOpen, title: "Building towards", detail: "A PhD" },
-        ].map(({ icon: Icon, title, detail }) => <div key={title} className="flex items-center gap-3 border-r border-white/10 px-3 py-4 first:pl-0 last:border-0"><Icon className="h-7 w-7 shrink-0 text-cyan-400" /><p className="text-sm font-semibold text-white">{title}<span className="block text-xs font-normal text-slate-400">{detail}</span></p></div>)}</PageContainer>
+        ].map(({ icon: Icon, title, detail }) => <div key={title} className="flex items-center gap-3 border-r border-white/10 px-3 py-4 first:pl-0 even:border-r-0 sm:even:border-r last:border-r-0"><Icon className="h-7 w-7 shrink-0 text-cyan-400" /><p className="text-sm font-semibold text-white">{title}<span className="block text-xs font-normal text-slate-400">{detail}</span></p></div>)}</PageContainer>
       </section>
       <section className="py-8 sm:py-10">
         <PageContainer>
           <SectionHeading>Academic background</SectionHeading>
           <article className="mt-5 grid gap-5 rounded-2xl border border-cyan-200/25 bg-gradient-to-r from-[#102630] to-[#081923] p-5 sm:grid-cols-[140px_1fr] sm:items-center sm:p-7">
-            <div className="flex aspect-square max-w-[140px] flex-col items-center justify-center rounded-2xl border border-white/20 bg-[#06131a] text-center"><span className="text-4xl font-bold text-cyan-400">M</span><span className="mt-1 text-sm font-bold leading-tight text-white">MIVA</span><span className="text-[10px] uppercase tracking-widest text-slate-400">Open University</span></div>
+            <div className="flex aspect-square max-w-[140px] flex-col items-center justify-center rounded-2xl border border-white/20 bg-[#06131a] text-center"><GraduationCap aria-hidden="true" className="h-10 w-10 text-cyan-400" /><span className="mt-1 text-sm font-bold leading-tight text-white">MIVA</span><span className="text-xs uppercase tracking-widest text-slate-400">Open University</span></div>
             <div><div className="flex flex-wrap items-start justify-between gap-3"><div><h2 className="text-xl font-bold text-white sm:text-2xl">Master of Information Technology</h2><p className="text-lg text-slate-300">Software Engineering</p></div><span className="rounded-full border border-cyan-300/40 px-3 py-1 text-xs text-cyan-200">In progress</span></div><p className="mt-3 flex items-center gap-2 text-sm text-slate-400"><CalendarDays className="h-4 w-4 text-cyan-300" /> Currently pursuing <span>·</span> Expected: 2027</p><p className="mt-3 text-sm leading-6 text-slate-300">A postgraduate program focused on software engineering, system design, software development, and emerging technologies in IT.</p></div>
           </article>
         </PageContainer>

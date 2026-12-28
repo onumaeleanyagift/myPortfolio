@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Code2, Layers3, Zap } from "lucide-react";
+import { ChartNoAxesColumnIncreasing, Code2, Database, Layers3, Workflow } from "lucide-react";
 import churchImage from "../assets/images/churchwebapp.png";
 import jobImage from "../assets/images/Jobfinder.png";
 import PageContainer from "../components/PageContainer";
@@ -68,13 +68,13 @@ export default function ProjectsPage() {
     <>
       <PageIntro
         eyebrow="Projects"
-        icon={Code2} visualIcons={[Code2, Layers3, Zap, Code2]}
+        icon={Code2} visualIcons={[Code2, Database, Workflow, ChartNoAxesColumnIncreasing]}
         title={<>Things I’ve <span className="text-cyan-400">built.</span></>}
         description="A collection of practical projects that solve real problems, explore new ideas, and strengthen my skills across full-stack, data, and systems development."
-        stats={<div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+        stats={<div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
           <div className="flex items-center gap-3 py-3"><Layers3 className="h-7 w-7 text-cyan-400" /><p><strong className="block text-xl text-white">6+</strong><span className="text-xs text-slate-400">Projects</span></p></div>
-          <div className="flex items-center gap-3 border-l border-white/10 px-4 py-3"><Code2 className="h-7 w-7 text-cyan-400" /><p><strong className="block text-white">Fullstack</strong><span className="text-xs text-slate-400">Web · APIs · Data</span></p></div>
-          <div className="flex items-center gap-3 border-l border-white/10 px-4 py-3"><Zap className="h-7 w-7 text-cyan-400" /><p><strong className="block text-white">Real use cases</strong><span className="text-xs text-slate-400">Productivity · Health · Finance</span></p></div>
+          <div className="flex items-center gap-3 px-4 py-3 sm:border-l sm:border-white/10"><Code2 className="h-7 w-7 text-cyan-400" /><p><strong className="block text-white">Fullstack</strong><span className="text-xs text-slate-400">Web · APIs · Data</span></p></div>
+          <div className="flex items-center gap-3 px-4 py-3 sm:border-l sm:border-white/10"><Workflow className="h-7 w-7 text-cyan-400" /><p><strong className="block text-white">Real use cases</strong><span className="text-xs text-slate-400">Productivity · Health · Finance</span></p></div>
         </div>}
       />
       <section className="py-8 sm:py-10">
