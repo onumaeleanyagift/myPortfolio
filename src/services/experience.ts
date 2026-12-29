@@ -2,6 +2,10 @@ import { supabase } from "../lib/supabase";
 import { fallbackExperience } from "../data/fallbackData";
 
 export async function getExperience() {
+  if (!supabase) {
+    return fallbackExperience;
+  }
+
   const { data, error } = await supabase
     .from("experience")
     .select("*")

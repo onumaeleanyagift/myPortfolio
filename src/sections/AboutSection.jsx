@@ -1,13 +1,3 @@
-import React, { useState } from "react";
-import { HardDriveDownload } from "lucide-react";
-import icon1 from "../assets/icons/html5.svg";
-import icon2 from "../assets/icons/css3.svg";
-import icon3 from "../assets/icons/js.svg";
-import icon4 from "../assets/icons/react.svg";
-import icon5 from "../assets/icons/git.svg";
-import icon6 from "../assets/icons/python.png";
-import icon7 from "../assets/icons/tailwind.png";
-import icon8 from "../assets/icons/next.png";
 
 const AboutSection = () => {
   return (

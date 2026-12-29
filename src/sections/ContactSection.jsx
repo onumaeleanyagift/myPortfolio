@@ -3,8 +3,6 @@ import { MapPin } from "lucide-react";
 import { Mail } from "lucide-react"
 import { Github } from "lucide-react";
 import { Linkedin } from "lucide-react";
-import { Twitter } from "lucide-react";
-
 
 const ContactSection = () => {
 
@@ -27,7 +25,7 @@ const ContactSection = () => {
       } else {
         alert("Error submitting form");
       }
-    } catch (err) {
+    } catch {
       alert("Submission failed");
     }
 
