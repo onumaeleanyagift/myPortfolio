@@ -11,13 +11,15 @@ type PageIntroProps = {
   image?: string;
   imageAlt?: string;
   stats?: ReactNode;
+  className?: string;
+  descriptionClassName?: string;
 };
 
-export default function PageIntro({ eyebrow, title, description, icon: Icon, visualIcons, image, imageAlt = "", stats }: PageIntroProps) {
+export default function PageIntro({ eyebrow, title, description, icon: Icon, visualIcons, image, imageAlt = "", stats, className = "", descriptionClassName = "" }: PageIntroProps) {
   const icons = visualIcons ?? (Icon ? [Icon, Icon, Icon, Icon] : []);
 
   return (
-    <section className="page-intro relative overflow-hidden border-b border-white/10 pb-8 pt-28 sm:pb-10 sm:pt-32">
+    <section className={`page-intro relative overflow-hidden border-b border-white/10 pb-8 pt-28 sm:pb-10 sm:pt-32 ${className}`.trim()}>
       <PageContainer>
         <div className={image ? "grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr]" : "grid items-center gap-8 lg:grid-cols-[1.1fr_0.9fr]"}>
           <div className="relative z-10 max-w-2xl">
@@ -26,7 +28,7 @@ export default function PageIntro({ eyebrow, title, description, icon: Icon, vis
               {eyebrow}
             </p>
             <h1 className="max-w-3xl text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">{title}</h1>
-            <p className="mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8">{description}</p>
+            <p className={`page-intro-description mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg sm:leading-8 ${descriptionClassName}`.trim()}>{description}</p>
           </div>
           {image ? (
             <div className="relative mx-auto aspect-[4/3] w-full max-w-[540px] overflow-hidden rounded-[2rem] border border-cyan-200/20 bg-[#0a1b25]">

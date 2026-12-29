@@ -381,7 +381,7 @@ html[data-theme="light"] .home-cta a {
 :root {
   color: #f2f4f8;
   background: #111720;
-  font-family: "Geist", sans-serif;
+  font-family: "Manrope", sans-serif;
 }
 
 body,
@@ -596,6 +596,77 @@ html[data-theme="light"] footer {
 
 html[data-theme="light"] .portfolio-main > section {
   border-color: transparent !important;
+}
+
+.company-logo-image {
+  display: block;
+  width: 82%;
+  height: 82%;
+  object-fit: contain;
+  border-radius: .4rem;
+  background: #fff;
+  padding: 3px;
+}
+.huawei-brand-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: .45rem;
+  background: #fff;
+  padding: 3px;
+}
+.experience-tool-logo {
+  object-fit: contain;
+  border-radius: .25rem;
+  background: #fff;
+  padding: 2px;
+}
+.experience-role-tools { min-width: 0; }
+
+/* Keep mobile type, spacing, and page gutters consistent across all routes. */
+@media (max-width: 640px) {
+  body { overflow-x: hidden; }
+  .page-intro { padding-top: 6.5rem !important; padding-bottom: 2rem !important; }
+  .page-intro h1,
+  .portfolio-main h1:not(.home-hero h1) {
+    font-size: clamp(2rem, 8vw, 2.65rem) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -.045em;
+  }
+  .about-hero h1 { font-size: clamp(2rem, 8vw, 2.65rem) !important; }
+  .home-hero h1 { font-size: clamp(2.25rem, 9vw, 3.35rem) !important; }
+  .page-intro p.mt-5 { margin-top: 1rem !important; }
+
+  .portfolio-main p { font-size: .9375rem; line-height: 1.55; }
+  .portfolio-main .text-xs { font-size: .75rem; line-height: 1.4; }
+  .portfolio-main .text-sm { font-size: .875rem; line-height: 1.55; }
+  .portfolio-main .text-base { font-size: 1rem; line-height: 1.6; }
+  .portfolio-main .text-lg { font-size: 1.0625rem; line-height: 1.5; }
+  .portfolio-main .text-xl { font-size: 1.125rem; line-height: 1.35; }
+  .portfolio-main .text-2xl { font-size: 1.5rem; line-height: 1.2; }
+  .portfolio-main .text-3xl { font-size: 1.75rem; line-height: 1.15; }
+  .portfolio-main .text-4xl { font-size: 2rem; line-height: 1.1; }
+  .portfolio-main .text-5xl { font-size: 2.5rem; line-height: 1.05; }
+  .portfolio-main .text-6xl { font-size: 2.75rem; line-height: 1.05; }
+
+  .experience-role { column-gap: .65rem; padding-left: 2rem; }
+  .experience-role-tools { grid-column: 2; }
+  .experience-tools-grid > div { min-width: 0; padding: .65rem .4rem; }
+  .company-logo-image { width: 86%; height: 86%; padding: 2px; }
+  .home-project-card { min-height: 0; }
+  .experience-page-intro { padding-bottom: .75rem !important; }
+  .experience-page-intro .mt-8 { margin-top: 1rem !important; }
+  .experience-list-section { padding-top: 1rem !important; }
+  .experience-intro-description,
+  .experience-description-copy { text-align: justify !important; text-justify: inter-word; }
+}
+
+.experience-intro-description,
+.experience-description-copy { text-align: justify; text-justify: inter-word; }
+
+@media (min-width: 641px) and (max-width: 1023px) {
+  .experience-role { grid-template-columns: 56px minmax(0, 1fr); padding-left: 3.25rem; }
+  .experience-role-tools { grid-column: 2; }
 }
 
 /* Shared button surface and state colors. Keep the pressed state on-brand in both themes. */
@@ -960,7 +1031,7 @@ html[data-theme="light"] .tech-ticker-toggle {
   color-scheme: dark;
   color: #f2f4f8;
   background: #111720;
-  font-family: "Geist", sans-serif;
+  font-family: "Manrope", sans-serif;
 }
 
 body,

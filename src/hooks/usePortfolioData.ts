@@ -1,6 +1,14 @@
 import { useEffect, useState } from "react";
 import { fallbackExperience, fallbackProjects } from "../data/fallbackData";
-import { BookOpen, ChartNoAxesColumnIncreasing, Church, Code2, FolderKanban, HeartPulse, Search } from "lucide-react";
+import {
+  BookOpen,
+  ChartNoAxesColumnIncreasing,
+  Church,
+  Code2,
+  FolderKanban,
+  HeartPulse,
+  Search,
+} from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { getExperience } from "../services/experience";
 import { getProjects } from "../services/projects";
@@ -29,11 +37,15 @@ export type ExperienceRecord = {
 };
 
 export function getProjectCategory(project: ProjectRecord) {
-  const details = `${project.title} ${project.description} ${(project.technologies ?? []).join(" ")}`.toLowerCase();
+  const details =
+    `${project.title} ${project.description} ${(project.technologies ?? []).join(" ")}`.toLowerCase();
   if (/health|medical|wellness/.test(details)) return "Health Tech";
-  if (/stock|finance|analytics|data analysis/.test(details)) return "Data & Analytics";
-  if (/church|full.?stack|fastapi|flask|supabase/.test(details)) return "Fullstack";
-  if (/web|website|react|next\.js|application|app/.test(details)) return "Web Apps";
+  if (/stock|finance|analytics|data analysis/.test(details))
+    return "Data & Analytics";
+  if (/church|full.?stack|fastapi|flask|supabase/.test(details))
+    return "Fullstack";
+  if (/web|website|react|next\.js|application|app/.test(details))
+    return "Web Apps";
   return "Other";
 }
 
@@ -51,7 +63,8 @@ export function toPortfolioProject(project: ProjectRecord) {
 export function getProjectIcon(project: ProjectRecord): LucideIcon {
   const details = `${project.title} ${project.description}`.toLowerCase();
   if (/health|medical|wellness/.test(details)) return HeartPulse;
-  if (/stock|finance|analytics|data analysis/.test(details)) return ChartNoAxesColumnIncreasing;
+  if (/stock|finance|analytics|data analysis/.test(details))
+    return ChartNoAxesColumnIncreasing;
   if (/church/.test(details)) return Church;
   if (/job|career/.test(details)) return Search;
   if (/project management|planning/.test(details)) return FolderKanban;
@@ -60,27 +73,85 @@ export function getProjectIcon(project: ProjectRecord): LucideIcon {
 }
 
 function yearsFromExperience(records: ExperienceRecord[]) {
-  const dates = records
-    .map((record) => record.start_date ? new Date(record.start_date).getTime() : NaN)
-    .filter(Number.isFinite);
-  if (!dates.length) return 0;
-  const earliest = Math.min(...dates);
-  return Math.max(0, Math.floor((Date.now() - earliest) / (365.2425 * 24 * 60 * 60 * 1000)));
+  const DAY_IN_MS = 24 * 60 * 60 * 1000;
+  const YEAR_IN_DAYS = 365.2425;
+  const now = Date.now();
+
+  const intervals = records
+    .map((record) => {
+      const start = record.start_date
+        ? new Date(record.start_date).getTime()
+        : NaN;
+
+      const end = record.end_date ? new Date(record.end_date).getTime() : now;
+
+      return { start, end };
+    })
+    .filter(
+      ({ start, end }) =>
+        Number.isFinite(start) && Number.isFinite(end) && start <= end,
+    )
+    .sort((a, b) => a.start - b.start);
+
+  if (!intervals.length) return 0;
+
+  let totalDays = 0;
+  let currentStart = intervals[0].start;
+  let currentEnd = intervals[0].end;
+
+  for (const interval of intervals.slice(1)) {
+    if (interval.start <= currentEnd) {
+      currentEnd = Math.max(currentEnd, interval.end);
+    } else {
+      totalDays += currentEnd - currentStart;
+      currentStart = interval.start;
+      currentEnd = interval.end;
+    }
+  }
+
+  totalDays += currentEnd - currentStart;
+
+  return Math.floor(totalDays / (DAY_IN_MS * YEAR_IN_DAYS));
 }
 
 export default function usePortfolioData() {
-  const [projects, setProjects] = useState<ProjectRecord[]>(fallbackProjects as ProjectRecord[]);
-  const [experience, setExperience] = useState<ExperienceRecord[]>(fallbackExperience as ExperienceRecord[]);
+  const [projects, setProjects] = useState<ProjectRecord[]>(
+    fallbackProjects as ProjectRecord[],
+  );
+  const [experience, setExperience] = useState<ExperienceRecord[]>(
+    fallbackExperience as ExperienceRecord[],
+  );
 
   useEffect(() => {
     let active = true;
-    Promise.all([getProjects(), getExperience()]).then(([projectRows, experienceRows]) => {
+
+    async function loadPortfolioData() {
+      const [projectResult, experienceResult] = await Promise.allSettled([
+        getProjects(),
+        getExperience(),
+      ]);
+
       if (!active) return;
-      setProjects(projectRows as ProjectRecord[]);
-      setExperience(experienceRows as ExperienceRecord[]);
-    });
-    return () => { active = false; };
+
+      if (projectResult.status === "fulfilled") {
+        setProjects(projectResult.value as ProjectRecord[]);
+      }
+
+      if (experienceResult.status === "fulfilled") {
+        setExperience(experienceResult.value as ExperienceRecord[]);
+      }
+    }
+
+    void loadPortfolioData();
+
+    return () => {
+      active = false;
+    };
   }, []);
 
-  return { projects, experience, yearsExperience: yearsFromExperience(experience) };
+  return {
+    projects,
+    experience,
+    yearsExperience: yearsFromExperience(experience),
+  };
 }
