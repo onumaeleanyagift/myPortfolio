@@ -1,6 +1,5 @@
 import { ArrowUpRight, BrainCircuit, Cloud, Layers3, Network, Send, ShieldCheck, Settings2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import TechnologyTag from "../components/TechnologyTag";
 import ActionButton from "../components/ActionButton";
 import PageContainer from "../components/PageContainer";
 import HomeProjectHighlights from "../sections/HomeProjectHighlights";
@@ -50,7 +49,6 @@ export default function HomePage() {
               <Icon aria-hidden="true" className="h-8 w-8 text-cyan-300" strokeWidth={1.8} />
               <h3 className="mt-2 min-h-10 text-base font-semibold leading-5 text-white">{project.title}</h3>
               <p className="home-project-description mt-1 min-h-10 text-xs leading-4 text-slate-300">{project.description}</p>
-              <div className="mt-3 flex flex-wrap gap-1.5">{(project.technologies ?? []).slice(0, 2).map((tag) => <TechnologyTag key={tag} name={tag} className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-xs text-slate-200" iconClassName="h-3 w-3" />)}</div>
             </article>; })}
             {projects.length === 0 && <p className="text-slate-300 sm:col-span-2 lg:col-span-4">Add projects in the admin page to show them here.</p>}
           </div>

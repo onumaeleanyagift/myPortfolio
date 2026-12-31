@@ -719,7 +719,7 @@ html[data-theme="light"] .button-secondary:active { background-color: #e0e7ff !i
   overflow: hidden;
 }
 .featured-project-description { -webkit-line-clamp: 3; }
-.home-project-description { -webkit-line-clamp: 4; }
+.home-project-description { -webkit-line-clamp: 5; }
 .project-card-description { -webkit-line-clamp: 3; }
 
 @media (min-width: 640px) and (max-width: 1023px) {

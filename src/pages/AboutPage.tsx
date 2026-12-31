@@ -65,9 +65,13 @@ export default function AboutPage() {
                 future PhD journey.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <ActionButton href="/contact" className="px-5 py-3 text-sm">
-                  <ArrowDownToLine aria-hidden="true" className="h-4 w-4" />{" "}
-                  Request CV{" "}
+                <ActionButton
+                  href="Eleanya Gift Onuma_Software Engineer_CV.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-3 text-sm"
+                >
+                  View Full Résumé
                   <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
                 </ActionButton>
                 <ActionButton
