@@ -1,61 +1,81 @@
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
+import {
+  LayoutDashboard,
+  FolderKanban,
+  BriefcaseBusiness,
+  PenLine,
+  LogOut,
+} from "lucide-react";
 import { supabase } from "../lib/supabase";
 
-const AdminNav = () => {
-  const location = useLocation();
+const navItems = [
+  { label: "Dashboard", to: "/oj-26-adm", icon: LayoutDashboard, end: true },
+  { label: "Projects", to: "/oj-26-adm/projects", icon: FolderKanban },
+  { label: "Experience", to: "/oj-26-adm/experience", icon: BriefcaseBusiness },
+  { label: "Writing", to: "/oj-26-adm/writing", icon: PenLine },
+];
+
+export default function AdminNav() {
   const navigate = useNavigate();
 
   const handleLogout = async () => {
-    await supabase.auth.signOut();
-    navigate("/oj-26-adm");
-  };
+    if (!supabase) {
+      navigate("/oj-26-adm", { replace: true });
+      return;
+    }
 
-  const linkClass = (path) => {
-    const active = location.pathname === path;
+    const { error } = await supabase.auth.signOut();
 
-    return `px-4 py-2 rounded-lg text-sm font-medium transition ${
-      active
-        ? "bg-[#2DD4BF] text-black"
-        : "text-gray-300 hover:bg-[#252525] hover:text-white"
-    }`;
+    if (error) {
+      console.error("Logout failed:", error);
+      return;
+    }
+
+    navigate("/oj-26-adm", { replace: true });
   };
 
   return (
-    <nav className="bg-[#1A1A1A] border-b border-gray-800">
-      <div className="max-w-6xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
-        <Link to="/oj-26-adm" className="text-xl font-bold text-white">
-          Admin
-        </Link>
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#06131a]/95 backdrop-blur-xl">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
+        <NavLink
+          to="/oj-26-adm"
+          className="text-xl font-bold tracking-tight text-white"
+        >
+          Admin<span className="text-cyan-400">.</span>
+        </NavLink>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <Link to="/oj-26-adm" className={linkClass("/admin")}>
-            Dashboard
-          </Link>
-
-          <Link
-            to="/oj-26-adm/projects"
-            className={linkClass("/admin/projects")}
-          >
-            Projects
-          </Link>
-
-          <Link
-            to="/oj-26-adm/experience"
-            className={linkClass("/admin/experience")}
-          >
-            Experience
-          </Link>
+        <nav
+          aria-label="Admin navigation"
+          className="flex flex-wrap items-center gap-1.5"
+        >
+          {navItems.map(({ label, to, icon: Icon, end }) => (
+            <NavLink
+              key={to}
+              to={to}
+              end={end}
+              className={({ isActive }) =>
+                `inline-flex items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-medium transition sm:px-4 ${
+                  isActive
+                    ? "border border-cyan-300/30 bg-cyan-400/10 text-cyan-300"
+                    : "border border-transparent text-slate-300 hover:border-white/10 hover:bg-white/5 hover:text-white"
+                }`
+              }
+            >
+              <Icon aria-hidden="true" className="h-4 w-4" />
+              {label}
+            </NavLink>
+          ))}
 
           <button
+            type="button"
             onClick={handleLogout}
-            className="px-4 py-2 rounded-lg text-sm font-medium text-red-400 hover:bg-red-500/10"
+            className="inline-flex items-center gap-2 rounded-xl border border-red-400/20 px-3 py-2.5 text-sm font-medium text-red-300 transition hover:bg-red-400/10 sm:px-4"
           >
+            <LogOut aria-hidden="true" className="h-4 w-4" />
             Logout
           </button>
-        </div>
+        </nav>
       </div>
-    </nav>
+    </header>
   );
-};
-
-export default AdminNav;
+}
